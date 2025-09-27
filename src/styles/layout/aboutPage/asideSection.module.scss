@@ -1,0 +1,23 @@
+.sideBarContentStyle {
+    margin-left: 50px;
+    max-width: 250px;
+}
+
+.passioContainer {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    max-width: 250px;
+    margin-left: 50px;
+}
+
+
+
+@media (max-width: 1024px) {
+    .sideBarContentStyle {
+        max-width: 190px;
+    }
+    .passioContainer {
+        margin-left: 35px;
+    }
+}

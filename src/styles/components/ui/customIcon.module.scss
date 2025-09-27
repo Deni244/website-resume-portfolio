@@ -1,0 +1,19 @@
+.iconContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 30px;
+    height: 30px;
+    border-radius: 100%;
+    background-color: var(--textPrimary);
+}
+.icon {
+    color: var(--castomPrimaryDark);
+    width: 20px;
+    height: 20px;
+}
+.image {
+    border-radius: 100%;
+    object-fit: cover;
+}

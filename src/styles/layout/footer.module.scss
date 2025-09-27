@@ -1,0 +1,46 @@
+.container {
+    width: 100%;
+    background-color: var(--castomPrimaryDark);
+    position: relative;
+}
+.cont {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 50px;
+    gap: 15px;
+    &::after {
+    content: '';
+    height: 2px;
+    background-color: var(--borderSoft);
+    width: 100%;
+    position: absolute;
+    bottom: 50px;
+    left: 0;
+    }
+    p {
+        text-align: center;
+        color: var(--secondaryText);
+        font-size: 13px;
+    }
+}
+.innerCnt {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 5px;
+    flex-wrap: wrap;
+    a {
+        color: var(--textPrimary);
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+}
+
+@media (max-width: 1024px) {
+    .cont {
+        padding: 25px 30px;
+    }
+}

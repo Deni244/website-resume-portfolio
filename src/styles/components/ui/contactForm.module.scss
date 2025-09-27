@@ -1,0 +1,110 @@
+
+.toggleCardContentForm {
+    display: flex;
+    justify-content: center;
+    border: 2px solid var(--borderSoft);
+    border-top: none;
+}
+
+.contactForm {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--textPrimary);
+    gap: 20px;
+    width: 100%;
+    border-radius: 15px;
+
+
+    button {
+        background: linear-gradient(0deg, var(--buttonPrimary2), var(--buttonInactive));
+        box-shadow: 2px 2px 6px 1px var(--buttonInactive);
+        color: var(--textPrimary);
+        border: none;
+        border-radius: 10px;
+        width: 100%;
+        padding: 10px 0;
+        transition: opacity .3s, transform .3s;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+            &:hover {
+                background: linear-gradient(0deg, var(--buttonInactive), var(--buttonPrimary2));
+            }
+            &:active {
+                transform: scale(0.99);
+                box-shadow: inset 2px 2px 6px 1px var(--buttonInactive);
+            }
+    }
+}
+
+%inputStyle {
+    outline: none;
+    font-weight: 500;
+    font-size: 16px;
+    padding: 5px;
+    background-color: inherit;
+    color: var(--textPrimary);
+    border-bottom: 2px solid var(--borderSoft);
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    background-color: inherit;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    width: 100%;
+    label {
+        font-size: 14px
+    }
+    input {
+       @extend %inputStyle;
+        width: 100%;
+        height: 45px;
+    }
+    textarea {
+        max-width: 100%;
+        width: 100%;
+        max-height: 140px;
+        min-height: 90px;
+        @extend %inputStyle;
+
+    }
+}
+.checkboxField {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 5px;
+
+    input {
+        accent-color: var(--buttonPrimary);
+        outline: none;
+        cursor: pointer;
+        width: 20px;
+        height: 20px;
+    }
+    label {
+        font-size: 14px;
+        color: var(--secondaryText);
+    }
+}
+.error {
+    text-align: center;
+    color: red;
+}
+.success {
+    text-align: center;
+    color: yellow;
+}
+
+
+@media (max-width: 590px) {
+    .toggleCardCnt {
+        width: 100%;
+    }
+}

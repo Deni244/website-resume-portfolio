@@ -1,0 +1,140 @@
+:root {
+  --castomPrimaryDark: #111822;
+  --sectionCard: #525e6a;
+  --borderSoft: #2b2f36;
+  --textPrimary: #dcdcdc; 
+  --secondaryText: #a0a0a0;
+  --buttonPrimary: #61473f;
+  --buttonPrimary2: #745855;
+ --accentHighlight: #e6b76c;
+ --accentHighlight05: rgba(230, 183, 108, 0.5);
+   --castomPrimaryDark05: #111822a1;
+  --accentButton1: #c4a484;
+  
+  
+  --accentGold: #F5C77A;
+
+  --accentPersec: #F2AA6D;
+
+  --accentBiruse: #6DBDA7;
+  --accentHolub: #5DAB9D;
+  
+  --buttonInactive: #4f362a;
+  --buttonPrimary3: #c08267;          
+}
+
+
+html,
+body,
+main {
+  min-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  background-color: var(--textPrimary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 60px;
+  padding-bottom: 0px;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style-type: none;
+}
+
+.cont {
+  position: relative;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+
+.base-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    // padding-top: 80px;
+}
+
+.base-section-1 {
+  background-color: var(--castomPrimaryDark);
+}
+
+.base-section-2 {
+    display: flex;
+    position: relative;
+    max-width: 1440px;
+    background-color: var(--castomPrimaryDark);
+    margin: 0 auto;
+
+    .container-1, .container-3 {
+        background: var(--textPrimary);
+    }
+    .container-1 {
+        display: flex;
+        flex-direction: column;
+        flex: 12;
+        box-sizing: border-box;
+    }
+    .container-2 {
+        position: relative;
+        z-index: 2;
+    }
+    .container-3 {
+        flex: 1;
+    }
+}
+
+.bntWrite {
+    padding: 8px 12px;
+    border-radius: 25px;
+    background: linear-gradient(45deg, var(--buttonPrimary2), var(--buttonPrimary));
+    box-shadow: 2px 2px 6px 1px var(--buttonInactive);
+    border: none;
+    color: var(--textPrimary);
+    width: 145px;
+    &:active {
+        box-shadow: inset 2px 2px 6px 1px var(--buttonInactive);
+    }
+    &:hover {
+        transform: scale(1.04);
+        background: linear-gradient(45deg, var(--buttonPrimary), var(--buttonPrimary2)); 
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        padding-top: 0;
+        padding-bottom: 60px;
+    }
+  }
+
+// @media (max-width: 1024px) {
+//   .base-section-1 {
+//     height: 118px;
+//   }
+// }
+
+/* @media (prefers-color-scheme: dark) {
+  html {
+    color-scheme: dark;
+  }
+} */
+
+

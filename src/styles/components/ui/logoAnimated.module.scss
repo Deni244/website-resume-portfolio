@@ -1,0 +1,120 @@
+// .container {
+//   display: flex;
+//   align-items: center;
+//   justify-content: center;
+//   font-size: 300px;
+//   color: #111822;
+//   position: relative;
+// }
+
+// .letter1, .letter2 {
+//   position: relative;
+//   display: inline-block;
+// }
+
+// .letter1 {
+//   text-shadow:
+//     2px 2px 0 #1c2735,
+//     4px 4px 0 #2a3546,
+//     6px 6px 0 #3b4660,
+//     8px 8px 0 #4c5875,
+//     10px 10px 4px rgba(0,0,0,0.6);
+// }
+
+// .letter2 {
+//   margin-left: -20px;
+//   margin-top: 20px;
+//   text-shadow:
+//     2px 2px 0 #2a3546,
+//     4px 4px 0 #3b4660,
+//     6px 6px 0 #4c5875,
+//     8px 8px 0 #5d6b88,
+//     10px 10px 4px rgba(0,0,0,0.7);
+// }
+
+// .pulse {
+//   animation: pulseStack 2.5s infinite cubic-bezier(0.68, -0.55, 0.27, 1.55);
+// }
+
+
+// @keyframes pulseStack {
+//   0%, 100% {
+//     text-shadow:
+//       6px -6px 0 #1c2735,
+//       12px -12px 0 #2a3546,
+//       18px -18px 0 #3b4660,
+//       24px -24px 0 #4c5875,
+//       30px -30px 4px rgba(0,0,0,0.6);
+//   }
+//   50% {
+//     text-shadow:
+//       7px -7px 0 #1c2735,
+//       14px -14px 0 #2a3546,
+//       21px -21px 0 #3b4660,
+//       28px -28px 0 #4c5875,
+//       35px -35px 4px rgba(0,0,0,0.6);
+//   }
+// }
+
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 300px;
+  color: #dcdcdc; /* новий основний колір */
+  position: relative;
+  font-family: 'Rubik Dirt', cursive;
+}
+
+.letter1, .letter2 {
+  position: relative;
+  display: inline-block;
+}
+
+/* 🔹 R */
+.letter1 {
+  text-shadow:
+    2px 2px 0 #b5b5b5,
+    4px 4px 0 #a0a0a0,
+    6px 6px 0 #8a8a8a,
+    8px 8px 0 #6e6e6e,
+    10px 10px 4px rgba(0,0,0,0.6);
+    z-index: 1;
+}
+
+/* 🔹 M */
+.letter2 {
+  margin-left: -80px;
+  margin-top: 20px;
+  text-shadow:
+    2px 2px 0 #a0a0a0,
+    4px 4px 0 #8a8a8a,
+    6px 6px 0 #6e6e6e,
+    8px 8px 0 #555555,
+    10px 10px 4px rgba(0,0,0,0.7);
+}
+
+/* 🔹 Пульсація */
+.pulse {
+  animation: pulseStack 2.5s infinite cubic-bezier(0.68, -0.55, 0.27, 1.55);
+}
+
+@keyframes pulseStack {
+  0%, 100% {
+    text-shadow:
+      6px -6px 0 #b5b5b5,
+      12px -12px 0 #a0a0a0,
+      18px -18px 0 #8a8a8a,
+      24px -24px 0 #6e6e6e,
+      30px -30px 4px rgba(0,0,0,0.6);
+  }
+  50% {
+    text-shadow:
+      7px -7px 0 #b5b5b5,
+      14px -14px 0 #a0a0a0,
+      21px -21px 0 #8a8a8a,
+      28px -28px 0 #6e6e6e,
+      35px -35px 4px rgba(0,0,0,0.6);
+  }
+}

@@ -1,0 +1,32 @@
+.wrapper {
+  display: inline-block;
+  position: relative;
+  margin: 0 auto;
+}
+
+.letter {
+  position: relative;
+  display: inline-block;
+  font-size: 62px;
+//   font-weight: 900;
+  color: var(--castomPrimaryDark);
+
+  /* псевдо-3D: світлі "ребра" + глибша тінь */
+  text-shadow:
+    1px 1px 0 #2a3545,
+    2px 2px 0 #3c4a5c,
+    3px 3px 0 #56697d,
+    4px 4px 3px rgba(0, 0, 0, 0.4);
+}
+.space {
+  display: inline-block;
+  width: 25px; /* можна підбирати */
+}
+
+/* накладання букв одна на одну */
+@for $i from 1 through 30 {
+  .letter:nth-child(#{$i}) {
+    z-index: (30 - $i); // перші попереду
+    margin-left: -10px;
+  }
+}

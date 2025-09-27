@@ -1,0 +1,27 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 0;
+}
+.textCont {
+    // background-color: var(--textPrimary);
+    width: 100%;
+    max-width: 100%;
+    border: 2px solid var(--borderSoft);
+    border-radius: 30px;
+    padding: 20px;
+}
+.text {
+    color: var(--textPrimary);
+    font-size: 16px;
+}
+
+@media (max-width: 590px) {
+    .textCont {
+        width: 90%;
+    }
+    .text {
+        font-size: 15px;
+    }
+}

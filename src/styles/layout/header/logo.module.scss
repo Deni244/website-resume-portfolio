@@ -1,0 +1,33 @@
+.container {
+    position: relative;
+    margin-bottom: 8px;
+}
+.link {
+    display: flex;
+    align-items: center;
+    color: var(--textPrimary);
+    font-size: 40px;
+    position: relative;
+    text-decoration: none;
+    // font-weight: 900;
+    .letter1 {
+        position: relative;
+        z-index: 2;
+        text-shadow:
+        1px 1px 0 #b5b5b5,
+        2px 2px 0 #a0a0a0,
+        3px 3px 0 #8a8a8a,
+        4px 4px 3px rgba(0,0,0,0.6);
+    }
+    .letter2 {
+        position: relative;
+        top: 8px;
+        left: -10px;
+        z-index: 1;
+         text-shadow:
+        1px 1px 0 #8a8a8a,
+        2px 2px 0 #6f6f6f,
+        3px 3px 0 #555,
+        4px 4px 3px rgba(0,0,0,0.7);
+    }
+}

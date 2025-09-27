@@ -1,0 +1,128 @@
+.Container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 40px 0px 10px;
+}
+
+.cardContainer {
+    width: 100%;
+    max-width: 100%;
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 20px;
+    border-radius: 35px;
+    border: 2px solid var(--borderSoft);
+}
+.cardCnt {
+    display: flex;
+    align-items: center;
+    color: var(--textPrimary);
+    P {
+        display: none;
+    }
+}
+.card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    // color: var(--borderSoft);
+    background-color: var(--castomPrimaryDark);
+    border-radius: 15px;
+    border: 2px solid var(--textPrimary);
+    cursor: pointer;
+    position: relative;
+       svg {
+        background-color: var(--castomPrimaryDark);
+        color: var(--textPrimary);
+        height: 70px;
+        width: 70px;
+        border-radius: 25px;
+    }
+    &:hover {
+        transform: scale(1.05);
+        box-shadow: 0 0 12px 6px rgba(182, 180, 180, .5);
+    }
+    &::after {
+    content: attr(data-title);
+    position: absolute;
+    transform: translateX(-50%);
+    background: var(--castomPrimaryDark);
+    border-radius: 50%;
+    left: 50%;
+    color: var(--accentHighlight);
+    font-size: 16px;
+    padding: 4px 8px;
+    border-radius: 6px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    white-space: nowrap;
+  }
+  &:hover::after {
+    opacity: 1;
+    transform: translateX(-50%) translateY(5px);
+  }
+}
+.icon {
+    height: 80px;
+}
+
+.btnLink {
+    padding: 5px 10px;
+    border-radius: 10px;
+    border: 2px solid var(--buttonPrimary);
+    color: var(--textPrimary);
+    background-color: var(--buttonPrimary);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    &:hover {
+        color: var(--buttonPrimary);
+        background-color: var(--textPrimary);
+        box-shadow: 0px 0px 9px rgba(182, 180, 180, .5);
+    }
+}
+@media (max-width: 1024px){
+    .cardContainer {
+        flex-direction: column;
+        width: inherit;
+        border: none;
+        padding: 0;
+    }
+    .cardCnt {
+        border-radius: 15px;
+        padding: 10px;
+        border: 2px solid var(--borderSoft);
+        gap: 10px;
+        P {
+            display: inline;
+        }
+    }
+    .card {
+        border-radius: 10px;
+        padding: 6px;
+        svg {
+            border-radius: 5px;
+            width: 30px;
+            height: 30px;
+        }
+        &:hover::after {
+  content: none;
+}
+    }
+}
+@media (max-width: 768px) {
+    .cardCnt {
+        P {
+            font-size: 14px;
+        }
+    }
+}
+@media (max-width: 590px) {
+    .cardContainer {
+        width: 90%;
+    }
+}

@@ -1,0 +1,31 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    // margin-left: 50px;
+    color: white;
+    // max-width: 250px;
+}
+.list {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    gap: 5px;
+    a:hover {
+        text-decoration: underline;
+    }
+}
+.textHeader {
+    color: var(--accentHighlight);
+}
+
+
+@media (max-width: 1024px) and (min-width: 768px) {
+    // .container {
+    //     max-width: 190px;
+    // }
+    .list {
+        font-size: 12px;
+    }
+}

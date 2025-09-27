@@ -1,0 +1,57 @@
+.MobileSidebar {
+display: none;
+}
+
+.toggleStyle {
+    width: 300px;
+}
+
+.toggleCardContent {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    background-color: var(--castomPrimaryDark);
+}
+
+.mobilePassioCnt {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    .hobbyCnt {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        span {
+        color: var(--textPrimary);
+    }
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+
+    .MobileSidebar {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+        position: relative;
+    }
+}
