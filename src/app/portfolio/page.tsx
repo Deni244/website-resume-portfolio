@@ -1,9 +1,9 @@
+import { aboutProject, myProjects } from '@/data/projectData';
 import FlagProject from '@/components/ui/flagProject';
 import ToggleCard from '@/components/ui/toggleCard';
 import TextTitle from '@/components/ui/TextTitle';
-import { aboutProject, myProjects } from '@/data/projectData';
 import Title3D from '@/components/ui/title3D';
-import styles from '@/styles/layout/portfolio.module.scss'
+import styles from '@/styles/layout/portfolio.module.scss';
 import { inter, montserrat } from "@/lib/fonts";
 
 

@@ -5,8 +5,8 @@ import { myProjects } from "@/data/projectData";
 import HighlightedText from "@/components/ui/highlightedText";
 import { Metadata } from "next";
 
-import styles from '@/styles/layout/projectPage.module.scss';
-import { montserrat, kurale, inter } from "@/lib/fonts";
+import styles  from '@/styles/layout/projectPage.module.scss';
+import { kurale } from "@/lib/fonts";
 import TopTitle from "@/components/ui/topTitle";
 import TextTitle from "@/components/ui/TextTitle";
 
@@ -29,6 +29,7 @@ export async function generateMetadata(
   }
 
   return {
+    metadataBase: new URL(`${process.env.META_DATA_BASE_URL}/portfolio`),
     title: `Portfolio | ${project.name} | RM`,
     description: project.shortDescription ?? "Деталі проєкту",
     openGraph: {

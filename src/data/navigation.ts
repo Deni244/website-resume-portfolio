@@ -1,5 +1,4 @@
-import { FaHome, FaUser, FaBriefcase, FaEnvelope } from "react-icons/fa";
-import { IoBriefcaseOutline } from "react-icons/io5";
+import { FaHome, FaUser, FaBriefcase} from "react-icons/fa";
 
 export const navList = [
     {

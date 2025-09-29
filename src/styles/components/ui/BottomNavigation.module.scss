@@ -9,8 +9,6 @@
     background-color: var(--castomPrimaryDark);
     width: 100%;
     height: 80px;
-    // padding-top: 10px;
-    // padding-bottom: 15px;
 }
 
 .listContainer {
@@ -20,10 +18,7 @@
     align-items: center;
     justify-content: space-around;
 }
-// .list {
-//     // flex: 1;
-    
-// }
+
 .link {
     display: flex;
     flex-direction: column;
@@ -38,16 +33,9 @@
         width: 45px;
         height: 45px;
         border-radius: 13px;
-    //     &::after {
-    //     content: attr(data-title);
-    //     position: absolute;
-    //     bottom: -15px;
-    //     font-size: 14px; 
-    // }
     }
     span {
         font-size: 14px;
-        // font-weight: 600;
     }
     
 }
@@ -55,7 +43,6 @@
 .linkActive {
     .iconCnt {
         border: 2px solid var(--accentHighlight);
-        // transform: scale(1.05);
         box-shadow: 0 0 8px 3px var(--accentHighlight05), inset 0 0 14px 3px var(--accentHighlight05);
     }
     color: var(--accentHighlight);

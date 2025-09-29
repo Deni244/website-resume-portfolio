@@ -27,7 +27,7 @@ export default function ContactSection() {
                 </div>
 
                 <div className={`${styles.contactContainer}`}>
-                    <p>Ви також можете зв’язатися зі мною напряму — за телефоном, електронною поштою.</p>
+                    <p>Ви також можете зв’язатися зі мною напряму - за телефоном, електронною поштою.</p>
                     <div className={styles.directContCnt}>
                         {directCont.map((cont, index) => (
                             <div key={index} className={`${styles.directContCnt}`}>

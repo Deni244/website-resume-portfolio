@@ -4,7 +4,6 @@ import { navList } from "@/data/navigation";
 import { usePathname } from "next/navigation";
 import styles from '@/styles/components/ui/BottomNavigation.module.scss'
 import { inter } from "@/lib/fonts";
-import ContactIcon from "./contactIcons";
 
 export default function BottomNavigation() {
     const pathname = usePathname();

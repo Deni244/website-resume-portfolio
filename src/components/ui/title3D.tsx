@@ -1,5 +1,5 @@
 
-import styles from "@/styles/components/ui/title3D.module.scss"
+import styles from "@/styles/components/ui/title3D.module.scss";
 import { rubikDirt } from "@/lib/fonts";
 type Props = {
   text: string;

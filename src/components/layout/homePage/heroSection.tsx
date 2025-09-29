@@ -3,7 +3,7 @@ import Image from "next/image";
 import CustomButton from '@/components/ui/customButton';
 import { aboutMe } from "@/data/aboutData";
 import styles from '@/styles/layout/homePage/heroSection.module.scss';
-import { montserrat, inter, kurale, rubikDirt } from "@/lib/fonts";
+import { inter, kurale, rubikDirt } from "@/lib/fonts";
 
 
 
@@ -33,10 +33,10 @@ export default function HeroSection() {
                     <div className={`${styles.image}`}>
                       <Image 
                         src="/myPhotos/Avatar2.png" 
-                        alt="Avatar2"  
-                        style={{ objectFit: 'cover' }}
+                        alt="Avatar2"
                         fill
-                        priority 
+                        priority
+                        sizes="100%" 
                     />
                     </div>
               </div>

@@ -8,10 +8,8 @@
   position: relative;
   display: inline-block;
   font-size: 62px;
-//   font-weight: 900;
   color: var(--castomPrimaryDark);
 
-  /* псевдо-3D: світлі "ребра" + глибша тінь */
   text-shadow:
     1px 1px 0 #2a3545,
     2px 2px 0 #3c4a5c,
@@ -20,13 +18,13 @@
 }
 .space {
   display: inline-block;
-  width: 25px; /* можна підбирати */
+  width: 25px;
 }
 
-/* накладання букв одна на одну */
+
 @for $i from 1 through 30 {
   .letter:nth-child(#{$i}) {
-    z-index: (30 - $i); // перші попереду
+    z-index: (30 - $i);
     margin-left: -10px;
   }
 }

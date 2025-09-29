@@ -37,7 +37,7 @@ export function SliderPhoto({photos}: Props) {
         <>
         <div className={`${styles.containerSliderPhoto}`}>
             <div className={`${styles.containerPhotoAuto}`}>
-                <Image priority className={`${styles.imageAuto}`} src={photos[currentIndex]} alt=""  />
+                <Image priority className={`${styles.imageAuto}`} src={photos[currentIndex]} alt="photoProject" fill sizes="100%"  />
             </div>
             <div className={`${styles.containerNavImg}`}>
                 <VscChevronLeft onClick={prevPhoto} className={`${styles.slideIconsLeft}`} size={40} color="white" />
@@ -49,7 +49,9 @@ export function SliderPhoto({photos}: Props) {
                 <div className={`${styles.fullscreenOverlay}`} onClick={closeFullScreen}>
                     <div className={`${styles.fullscreenContainer}`} {...handlers} onClick={(e) => e.stopPropagation()}>
                         <VscClose className={`${styles.closeBtn}`} size={40} color="white" onClick={closeFullScreen} />
-                        <Image priority className={`${styles.fullscreenImage}`} src={photos[currentIndex]} alt="Car" />
+                        <div className={`${styles.fullscreenImage}`}>
+                            <Image src={photos[currentIndex]} alt="photoProject" fill sizes="100%"   />
+                        </div>
                         <div className={`${styles.containerNavImg}`}>
                             <VscChevronLeft onClick={prevPhoto} className={`${styles.slideIconsLeft}`} size={40} color="white" />
                             <VscChevronRight  onClick={nextPhoto} className={`${styles.slideIconsRight}`} size={40} color="white" />

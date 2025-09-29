@@ -3,9 +3,7 @@
     flex-direction: column;
     align-items: flex-start;
     gap: 10px;
-    // margin-left: 50px;
-    color: white;
-    // max-width: 250px;
+    color: var(--textPrimary);
 }
 .list {
     display: flex;
@@ -22,9 +20,6 @@
 
 
 @media (max-width: 1024px) and (min-width: 768px) {
-    // .container {
-    //     max-width: 190px;
-    // }
     .list {
         font-size: 12px;
     }
