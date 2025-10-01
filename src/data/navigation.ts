@@ -1,8 +1,7 @@
 import { FaHome, FaUser, FaBriefcase} from "react-icons/fa";
-
 export const navList = [
     {
-        name: 'На головну',
+        name: 'Головна',
         icon: FaHome,
         href: '/'
     },

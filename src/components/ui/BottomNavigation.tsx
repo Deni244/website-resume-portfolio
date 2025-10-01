@@ -18,7 +18,7 @@ export default function BottomNavigation() {
                     <li key={index} className={`${styles.list}`}>                     
                         <Link href={link.href} className={`${styles.link} ${isActive ? styles.linkActive : styles.linkNoActive}`}>
                             <div className={`${styles.iconCnt}`}>
-                                <Icon size={25}/>
+                                <Icon size={18}/>
                             </div>
                             <span className={`${inter.className}`}>{link.name}</span>
                         </Link>
